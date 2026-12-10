@@ -7,7 +7,7 @@
 }
 
 html {
-  scroll-behavior: smooth;
+  scroll-behavior: smooth; /*faz com que a página deslize suavemente*/
 }
 
 body {
@@ -202,7 +202,7 @@ body {
 .estrelas {
   color: #D48806;
   font-size: 1.2rem;
-  letter-spacing: 2px;
+  letter-spacing: 2px; /*espaçamento horizontal entre as letras de um texto*/
   margin-bottom: 12px;
 }
 
